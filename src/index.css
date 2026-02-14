@@ -1,0 +1,8 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-blue-200 to-purple-300 dark:from-gray-900 dark:to-black transition-all duration-500;
+}
